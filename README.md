@@ -1,62 +1,141 @@
-# Saas UI - Next.js - landing page.
+# Haris Pharmaceuticals – Corporate Website
 
-This is a free Next.js landing page template based on https://saas-ui.dev.
-Feel free to submit any feature requests. If you use this template please share what you've built [on Twitter](https://twitter.com/saas_js) 🚀.
+**Live Website:** https://haris0-1.vercel.app/
 
-**[View demo](https://saas-ui-nextjs-landing-page.netlify.app/)**
+## Overview
 
-## Tech
+Haris Pharmaceuticals is a corporate website developed to establish and present the company's digital identity. The website introduces the company, communicates its business activities, and provides visitors with information about its pharmaceutical operations.
 
-- Next.js (App router)
-- Chakra UI
-- Saas UI
-- Typescript
+The project was originally based on the **SaaS UI – Next.js Landing Page** template and was customized to reflect Haris Pharmaceuticals' corporate identity, branding, content, and website requirements.
 
-## Features
+The customization involved adapting the original landing page structure, modifying website sections, updating visual elements, and configuring the application for production deployment.
 
-- Feature blocks
-- Testimonials
-- Pricing tables
-- Log in and Sign up pages
-- FAQ
+## Website Customizations
 
-## Getting Started
+### 1. Branding and Corporate Identity
+- Replaced the original SaaS template branding with Haris Pharmaceuticals branding.
+- Customized the website logo and visual assets.
+- Updated website titles, descriptions, and metadata.
+- Adapted the design to reflect the company's identity.
 
-First, clone this repo and run `pnpm i`
+### 2. Website Design and Layout
+- Customized the original landing page structure.
+- Modified existing components and content sections.
+- Adapted typography, colors, spacing, and visual presentation.
+- Improved the presentation of company information.
+- Customized responsive layouts for desktop, tablet, and mobile devices.
 
-To start the app run:
+### 3. Website Content
+- Adapted the original template content to the pharmaceutical business.
+- Customized company introduction and business presentation.
+- Modified existing website sections to suit corporate communication.
+- Updated calls to action and navigation elements.
+
+### 4. SEO and Website Configuration
+- Customized page titles and meta descriptions.
+- Configured website metadata.
+- Adapted social sharing information.
+- Prepared the website for search engine visibility.
+- Configured the production deployment.
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Next.js | React-based web framework |
+| React | Component-based UI development |
+| TypeScript | Type-safe JavaScript development |
+| Chakra UI | UI components and styling |
+| SaaS UI | Original UI component foundation |
+| CSS | Website styling |
+| Vercel | Hosting and deployment |
+| Git & GitHub | Version control |
+
+## Original Template
+
+This project is based on the open-source SaaS UI Next.js Landing Page template.
+
+- **Original template:** https://github.com/saas-js/saas-ui-nextjs-landing-page
+- **Original demo:** https://saas-ui-nextjs-landing-page.netlify.app/
+- **SaaS UI documentation:** https://saas-ui.dev/docs
+
+The original template provided the initial foundation. The website's branding, content, layout, and configuration were customized for Haris Pharmaceuticals.
+
+## Running the Project Locally
+
+### Requirements
+- Node.js
+- pnpm
+- Git
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_REPOSITORY_URL
+cd YOUR_PROJECT_DIRECTORY
+```
+
+### 2. Install Dependencies
+
+```bash
+pnpm install
+```
+
+### 3. Start Development Server
 
 ```bash
 pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open the following URL in your browser:
 
-You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-## Configuration
+### 4. Build for Production
 
-Configuration files to edit basic site information, add testimonials, faq and pricing table can be found in `/data`.
+```bash
+pnpm build
+```
 
-## Learn More
+### 5. Run Production Server
 
-Find out more about Saas UI.
+```bash
+pnpm start
+```
 
-- [Saas UI Documentation](https://saas-ui.dev/docs).
+## Deployment
 
-To learn more about Next.js, take a look at the following resources:
+The website is deployed using Vercel.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+**Production URL:** https://haris0-1.vercel.app/
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+## Development Contributions
 
-## Deploy on Vercel
+**Developer: Samson Abebe**
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+My contributions to this project include:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+- Customizing the original SaaS UI Next.js template.
+- Adapting the website to Haris Pharmaceuticals' corporate identity.
+- Modifying existing React components and page layouts.
+- Customizing website content and visual elements.
+- Implementing responsive website layouts.
+- Configuring website metadata and SEO elements.
+- Preparing the application for production.
+- Deploying the website using Vercel.
 
-## License
+## Credits and Attribution
 
-MIT
+- **Original template:** SaaS UI – Next.js Landing Page.
+- **Original UI framework:** SaaS UI.
+- **Customization and implementation:** Samson Abebe.
+- **Business:** Haris Pharmaceuticals.
+- **Deployment:** Vercel.
+
+**License:** MIT (original template license; verify the repository's license and preserve its attribution requirements).
+
+---
+
+*This project demonstrates practical experience in Next.js, React, TypeScript, UI customization, responsive web development, SEO configuration, and production deployment.*
