@@ -1,6 +1,6 @@
 # Haris Pharmaceuticals – Corporate Website
 
-**Live Website:** https://haris0-1.vercel.app/
+**Live Website:** https://harispharma.com/
 
 ## Overview
 
